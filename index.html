@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jai’s Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><button onclick="scrollToSection('about')">About Me</button></li>
+      <li><button onclick="scrollToSection('skills')">Skills</button></li>
+      <li><button onclick="scrollToSection('projects')">Projects</button></li>
+     
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I’m Jayanthan a resilient, practical learner focused on backend development, responsive design, and health optimization.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Java & Spring Boot</li>
+        <li>Responsive Web Design</li>
+        <li>Command-line Workflows (Termux, Ubuntu)</li>
+       
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>An e-commerce website created with godaddy and canva></li>
+        <li>Responsive Static Portfolio (HTML/CSS)</li>
+       
+      </ul>
+    </section>
+    <section id ="projects link">
+        <h2>links</h2>
+        <ul>
+            <li>https://stylma.godaddysites.com/</li>
+            <li>https://jayanthan5.github.io/Portfolio-/</li>
+        </ul>
+        </section>
+   
+  </main>
+
+  <!-- Smooth Scroll Script -->
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
